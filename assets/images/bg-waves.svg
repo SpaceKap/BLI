@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" fill="none" aria-hidden="true">
+  <defs>
+    <pattern id="seigaiha" x="0" y="0" width="60" height="34" patternUnits="userSpaceOnUse">
+      <path d="M0 34 Q15 0, 30 34 T60 34" stroke="#b88098" stroke-width="0.9" fill="none" opacity="0.5"/>
+      <path d="M0 34 Q15 10, 30 34 T60 34" stroke="#ff1a1a" stroke-width="0.65" fill="none" opacity="0.3"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="800" fill="url(#seigaiha)"/>
+</svg>

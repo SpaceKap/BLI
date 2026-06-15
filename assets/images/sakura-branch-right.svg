@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700" fill="none" aria-hidden="true">
+  <defs>
+    <g id="flower-sm">
+      <ellipse cx="0" cy="-5.5" rx="3.2" ry="5.8" fill="#e8d0dc" opacity="0.85"/>
+      <ellipse cx="0" cy="-5.5" rx="3.2" ry="5.8" fill="#e8d0dc" opacity="0.85" transform="rotate(72)"/>
+      <ellipse cx="0" cy="-5.5" rx="3.2" ry="5.8" fill="#e8d0dc" opacity="0.85" transform="rotate(144)"/>
+      <ellipse cx="0" cy="-5.5" rx="3.2" ry="5.8" fill="#e8d0dc" opacity="0.85" transform="rotate(216)"/>
+      <ellipse cx="0" cy="-5.5" rx="3.2" ry="5.8" fill="#e8d0dc" opacity="0.85" transform="rotate(288)"/>
+      <circle r="1.6" fill="#f0e4ea" opacity="0.9"/>
+    </g>
+    <g id="flower-md">
+      <ellipse cx="0" cy="-8" rx="4.8" ry="8.5" fill="#ff8888" opacity="0.9"/>
+      <ellipse cx="0" cy="-8" rx="4.8" ry="8.5" fill="#ff8888" opacity="0.9" transform="rotate(72)"/>
+      <ellipse cx="0" cy="-8" rx="4.8" ry="8.5" fill="#ff8888" opacity="0.9" transform="rotate(144)"/>
+      <ellipse cx="0" cy="-8" rx="4.8" ry="8.5" fill="#ff8888" opacity="0.9" transform="rotate(216)"/>
+      <ellipse cx="0" cy="-8" rx="4.8" ry="8.5" fill="#ff8888" opacity="0.9" transform="rotate(288)"/>
+      <circle r="2.4" fill="#f0e4ea" opacity="0.95"/>
+      <circle r="1" fill="#ff4444" opacity="0.5"/>
+    </g>
+    <g id="flower-lg">
+      <ellipse cx="0" cy="-11" rx="6.5" ry="11.5" fill="#ff4444" opacity="0.88"/>
+      <ellipse cx="0" cy="-11" rx="6.5" ry="11.5" fill="#ff4444" opacity="0.88" transform="rotate(72)"/>
+      <ellipse cx="0" cy="-11" rx="6.5" ry="11.5" fill="#ff4444" opacity="0.88" transform="rotate(144)"/>
+      <ellipse cx="0" cy="-11" rx="6.5" ry="11.5" fill="#ff4444" opacity="0.88" transform="rotate(216)"/>
+      <ellipse cx="0" cy="-11" rx="6.5" ry="11.5" fill="#ff4444" opacity="0.88" transform="rotate(288)"/>
+      <circle r="3.2" fill="#f0e4ea" opacity="0.95"/>
+      <circle r="1.3" fill="#ff1a1a" opacity="0.45"/>
+    </g>
+  </defs>
+
+  <path d="M930 -10 C770 90, 670 190, 570 290 S400 470, 300 550 S140 650, -20 710" stroke="#5c3a47" stroke-width="4" stroke-linecap="round" opacity="0.32"/>
+  <path d="M710 115 C650 175, 590 225, 530 275" stroke="#5c3a47" stroke-width="2.6" stroke-linecap="round" opacity="0.26"/>
+  <path d="M590 255 C530 305, 470 355, 410 395" stroke="#5c3a47" stroke-width="2" stroke-linecap="round" opacity="0.22"/>
+  <path d="M470 375 C410 415, 350 465, 290 505" stroke="#5c3a47" stroke-width="1.6" stroke-linecap="round" opacity="0.18"/>
+
+  <use href="#flower-lg" transform="translate(755 125) rotate(14) scale(2.2)"/>
+  <use href="#flower-md" transform="translate(735 110) rotate(-24) scale(1.7)"/>
+  <use href="#flower-md" transform="translate(778 140) rotate(32) scale(1.6)"/>
+
+  <use href="#flower-lg" transform="translate(635 245) rotate(-10) scale(2)"/>
+  <use href="#flower-md" transform="translate(615 230) rotate(20) scale(1.6)"/>
+  <use href="#flower-sm" transform="translate(660 260) rotate(-28) scale(1.4)"/>
+
+  <use href="#flower-md" transform="translate(515 355) rotate(8) scale(1.9)"/>
+  <use href="#flower-sm" transform="translate(495 340) rotate(-16) scale(1.5)"/>
+  <use href="#flower-sm" transform="translate(540 370) rotate(30) scale(1.3)"/>
+
+  <use href="#flower-md" transform="translate(395 465) rotate(-12) scale(1.8)"/>
+  <use href="#flower-sm" transform="translate(275 555) rotate(16) scale(1.5)"/>
+
+  <ellipse cx="675" cy="195" rx="3" ry="5" fill="#ff8888" opacity="0.48" transform="rotate(-30 675 195)"/>
+  <ellipse cx="555" cy="315" rx="2.5" ry="4.5" fill="#e8d0dc" opacity="0.42" transform="rotate(45 555 315)"/>
+  <ellipse cx="435" cy="425" rx="2.5" ry="4" fill="#ff8888" opacity="0.4" transform="rotate(-50 435 425)"/>
+  <ellipse cx="315" cy="515" rx="2" ry="3.5" fill="#e8d0dc" opacity="0.36" transform="rotate(35 315 515)"/>
+</svg>
